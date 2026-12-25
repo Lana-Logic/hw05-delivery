@@ -1,6 +1,7 @@
+```
 # hw05-delivery 
 ## case when order amount is small and big distance and does not qualify for free delivery
-```
+
 // delivery.js
 // This program calculates delivery fees.
 // Rules: Free delivery for members or orders of $50 or more.
@@ -27,6 +28,8 @@ else {
 console.log (`Delivery fee is $${deliveryFee}`);
 }
 Delivery fee is $8
+
+
 ### case when customer is a member
 
 // delivery.js
@@ -56,6 +59,7 @@ console.log (`Delivery fee is $${deliveryFee}`);
 }
 
 Delivery fee is $0
+
 
 #### Case when order amount is high and qualifies for free delivery
 // delivery.js
